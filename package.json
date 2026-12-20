@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
+    "@langchain/classic": "^1.0.67",
     "@langchain/community": "^1.1.29",
     "@langchain/core": "^1.5.6",
     "@langchain/google-genai": "^2.3.11",

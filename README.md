@@ -69,6 +69,5 @@ These values are set directly in `index.js`:
 ## Limitations
 
 - The vector store is in memory, so the PDF is embedded again on every run.
-- Follow-up questions are searched exactly as typed. Gemini sees the chat history when answering, but a vague follow-up such as "tell me more about that" may retrieve the wrong chunks.
 - The listed pages are those of the retrieved chunks, not necessarily the ones the answer relied on.
 - PDF text and your questions are sent to the Gemini API, so avoid confidential documents unless that is acceptable.
